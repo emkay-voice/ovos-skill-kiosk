@@ -1,0 +1,20 @@
+{
+ "kiosk.title": "Skärm och kiosk",
+ "kiosk.intro": "För en assistent på en skärm: helskärm, skärmen hålls tänd och installation som app. Du kan också säga “helskärm” eller “håll skärmen tänd”.",
+ "kiosk.who": "Det är skärmen själv som gör det, så det fungerar där Emkay eller en annan skärm som kan det körs.",
+ "kiosk.now": "Den här skärmen",
+ "kiosk.fullscreen": "Helskärm",
+ "kiosk.awake": "Skärmen hålls tänd",
+ "kiosk.app": "Installerad som app",
+ "kiosk.yes": "Ja",
+ "kiosk.no": "Nej",
+ "kiosk.unsupported": "Den här webbläsaren kan inte visa helskärm eller installera appar.",
+ "kiosk.tap": "Tryck på den stora knappen på skärmen för att bli klar.",
+ "kiosk.ios": "På en iPhone eller iPad: tryck på Dela och sedan Lägg till på hemskärmen.",
+ "kiosk.fs.on": "Helskärm",
+ "kiosk.fs.off": "Lämna helskärm",
+ "kiosk.aw.on": "Håll skärmen tänd",
+ "kiosk.aw.off": "Låt skärmen sova",
+ "kiosk.install": "Installera som app",
+ "kiosk.sent": "Skickat till skärmen. Visar den en stor knapp, tryck på den."
+}

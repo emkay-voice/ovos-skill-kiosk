@@ -1,0 +1,20 @@
+{
+ "kiosk.title": "Skjerm og kiosk",
+ "kiosk.intro": "For en assistent på en skjerm: fullskjerm, skjermen holdt på og installering som app. Du kan også si “fullskjerm” eller “hold skjermen på”.",
+ "kiosk.who": "Det er skjermen selv som gjør det, så det virker der Emkay eller en annen skjerm som kan det, kjører.",
+ "kiosk.now": "Denne skjermen",
+ "kiosk.fullscreen": "Fullskjerm",
+ "kiosk.awake": "Skjermen holdes på",
+ "kiosk.app": "Installert som app",
+ "kiosk.yes": "Ja",
+ "kiosk.no": "Nei",
+ "kiosk.unsupported": "Denne nettleseren kan ikke vise fullskjerm eller installere apper.",
+ "kiosk.tap": "Trykk på den store knappen på skjermen for å gjøre det ferdig.",
+ "kiosk.ios": "På en iPhone eller iPad: trykk på Del og deretter Legg til på Hjem-skjerm.",
+ "kiosk.fs.on": "Fullskjerm",
+ "kiosk.fs.off": "Forlat fullskjerm",
+ "kiosk.aw.on": "Hold skjermen på",
+ "kiosk.aw.off": "La skjermen sove",
+ "kiosk.install": "Installer som app",
+ "kiosk.sent": "Sendt til skjermen. Viser den en stor knapp, så trykk på den."
+}

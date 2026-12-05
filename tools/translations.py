@@ -112,6 +112,9 @@ T = {
            "Dagoeneko aplikazio gisa instalatuta nago.", "Sakatu pantailako botoia aplikazio gisa instalatzeko.",
            "iPhone edo iPad batean: sakatu Partekatu eta gero Gehitu hasierako pantailan.", "Nabigatzaile honek ezin nau aplikazio gisa instalatu; probatu Chrome edo Edge."],
           "Pantaila bateko laguntzailea, ahotsez: pantaila osoa, pantaila piztuta, aplikazio gisa instalatu.", ["Pantaila osoa", "Mantendu pantaila piztuta", "Instalatu zure burua aplikazio gisa"]),
+# Swedish and Norwegian Bokmål are machine translated (emkay-voice/design#3)
+'sv-SE': ([['helskärm', 'gå till helskärm', '(slå på|starta) helskärm', 'visa på hela skärmen'], ['(avsluta|lämna|stäng av) helskärm', 'helskärm av', 'stäng helskärmen'], ['håll skärmen tänd', 'släck inte skärmen', 'håll dig vaken', 'låt skärmen vara tänd'], ['låt skärmen sova', 'du får släcka skärmen', 'låt skärmen släckas'], ['installera dig som app', 'installera (appen|som app)', 'lägg dig på hemskärmen', 'installera emkay']], ['Den här skärmen kan inte göra det härifrån.', 'Tryck på knappen på skärmen, så går jag till helskärm.', 'Jag är i helskärm.', 'Helskärm är avstängt.', 'Jag håller skärmen tänd.', 'Skärmen får sova nu.', 'Jag är redan installerad som app.', 'Tryck på knappen på skärmen för att installera mig som app.', 'På en iPhone eller iPad: tryck på Dela och sedan Lägg till på hemskärmen.', 'Den här webbläsaren kan inte installera mig som app; prova Chrome eller Edge.'], 'En assistent på en skärm, med rösten: helskärm, håll skärmen tänd, installera som app.', ['Helskärm', 'Håll skärmen tänd', 'Installera dig som app']),
+'nb-NO': ([['fullskjerm', 'gå til fullskjerm', '(slå på|start) fullskjerm', 'vis på hele skjermen'], ['(avslutt|forlat|stopp) fullskjerm', 'fullskjerm av', 'slå av fullskjerm'], ['hold skjermen på', 'ikke slå av skjermen', 'hold deg våken', 'la skjermen være på'], ['la skjermen sove', 'du kan slå av skjermen', 'la skjermen slukke'], ['installer deg som app', 'installer (appen|som app)', 'legg deg på hjemskjermen', 'installer emkay']], ['Denne skjermen kan ikke gjøre det herfra.', 'Trykk på knappen på skjermen, så går jeg til fullskjerm.', 'Jeg er i fullskjerm.', 'Fullskjerm er slått av.', 'Jeg holder skjermen på.', 'Skjermen kan sove nå.', 'Jeg er allerede installert som app.', 'Trykk på knappen på skjermen for å installere meg som app.', 'På en iPhone eller iPad: trykk på Del og deretter Legg til på Hjem-skjerm.', 'Denne nettleseren kan ikke installere meg som app; prøv Chrome eller Edge.'], 'En assistent på en skjerm, med stemmen: fullskjerm, hold skjermen på, installer som app.', ['Fullskjerm', 'Hold skjermen på', 'Installer deg som app']),
 }
 
 ROOT = Path(__file__).parent.parent / "ovos_skill_kiosk" / "locale"
@@ -125,6 +128,7 @@ for lang, (intents, dialogs, desc, examples) in T.items():
         (loc / f"{name}.dialog").write_text(text + "\n", encoding="utf-8")
     (loc / "skill.json").write_text(json.dumps({
         "skill_id": "ovos-skill-kiosk.emkay-voice", "source": "https://github.com/emkay-voice/ovos-skill-kiosk",
+        "package_name": "ovos-skill-kiosk", "pip_spec": "ovos-skill-kiosk", "license": "Apache-2.0", "author": "emkay-voice",
         "name": "Kiosk", "description": desc, "examples": examples, "icon": ICON,
         "tags": ["kiosk", "screen", "emkay"]}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(lang)
