@@ -1,0 +1,15 @@
+{"utterance": "sae da pantalla completa", "lang": "gl-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_off.intent", "machine_generated": true}
+{"utterance": "desactiva a pantalla completa", "lang": "gl-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_off.intent", "machine_generated": true}
+{"utterance": "quita a pantalla completa", "lang": "gl-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_off.intent", "machine_generated": true}
+{"utterance": "pantalla completa", "lang": "gl-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_on.intent", "machine_generated": true}
+{"utterance": "pon a pantalla completa", "lang": "gl-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_on.intent", "machine_generated": true}
+{"utterance": "activa a pantalla completa", "lang": "gl-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_on.intent", "machine_generated": true}
+{"utterance": "instálate como aplicación", "lang": "gl-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "install_app.intent", "machine_generated": true}
+{"utterance": "instala a aplicación", "lang": "gl-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "install_app.intent", "machine_generated": true}
+{"utterance": "ponte na pantalla de inicio", "lang": "gl-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "install_app.intent", "machine_generated": true}
+{"utterance": "deixa que a pantalla se apague", "lang": "gl-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_off.intent", "machine_generated": true}
+{"utterance": "podes apagar a pantalla", "lang": "gl-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_off.intent", "machine_generated": true}
+{"utterance": "deixa durmir a pantalla", "lang": "gl-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_off.intent", "machine_generated": true}
+{"utterance": "mantén a pantalla acesa", "lang": "gl-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_on.intent", "machine_generated": true}
+{"utterance": "non apagues a pantalla", "lang": "gl-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_on.intent", "machine_generated": true}
+{"utterance": "queda esperto", "lang": "gl-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_on.intent", "machine_generated": true}

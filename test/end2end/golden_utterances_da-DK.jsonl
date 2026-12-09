@@ -1,0 +1,15 @@
+{"utterance": "afslut fuld skærm", "lang": "da-DK", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_off.intent", "machine_generated": true}
+{"utterance": "forlad fuld skærm", "lang": "da-DK", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_off.intent", "machine_generated": true}
+{"utterance": "stop fuld skærm", "lang": "da-DK", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_off.intent", "machine_generated": true}
+{"utterance": "fuld skærm", "lang": "da-DK", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_on.intent", "machine_generated": true}
+{"utterance": "gå i fuld skærm", "lang": "da-DK", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_on.intent", "machine_generated": true}
+{"utterance": "slå fuld skærm til", "lang": "da-DK", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_on.intent", "machine_generated": true}
+{"utterance": "installer dig som app", "lang": "da-DK", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "install_app.intent", "machine_generated": true}
+{"utterance": "installer appen", "lang": "da-DK", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "install_app.intent", "machine_generated": true}
+{"utterance": "installer som app", "lang": "da-DK", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "install_app.intent", "machine_generated": true}
+{"utterance": "lad skærmen sove", "lang": "da-DK", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_off.intent", "machine_generated": true}
+{"utterance": "du må slukke skærmen", "lang": "da-DK", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_off.intent", "machine_generated": true}
+{"utterance": "lad skærmen slukke", "lang": "da-DK", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_off.intent", "machine_generated": true}
+{"utterance": "hold skærmen tændt", "lang": "da-DK", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_on.intent", "machine_generated": true}
+{"utterance": "sluk ikke skærmen", "lang": "da-DK", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_on.intent", "machine_generated": true}
+{"utterance": "bliv vågen", "lang": "da-DK", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_on.intent", "machine_generated": true}

@@ -1,0 +1,15 @@
+{"utterance": "irten pantaila osotik", "lang": "eu-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_off.intent", "machine_generated": true}
+{"utterance": "desaktibatu pantaila osoa", "lang": "eu-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_off.intent", "machine_generated": true}
+{"utterance": "kendu pantaila osoa", "lang": "eu-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_off.intent", "machine_generated": true}
+{"utterance": "pantaila osoa", "lang": "eu-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_on.intent", "machine_generated": true}
+{"utterance": "jarri pantaila osoan", "lang": "eu-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_on.intent", "machine_generated": true}
+{"utterance": "aktibatu pantaila osoa", "lang": "eu-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_on.intent", "machine_generated": true}
+{"utterance": "instalatu zure burua aplikazio gisa", "lang": "eu-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "install_app.intent", "machine_generated": true}
+{"utterance": "instalatu aplikazioa", "lang": "eu-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "install_app.intent", "machine_generated": true}
+{"utterance": "jarri hasierako pantailan", "lang": "eu-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "install_app.intent", "machine_generated": true}
+{"utterance": "utzi pantaila lotan", "lang": "eu-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_off.intent", "machine_generated": true}
+{"utterance": "pantaila itzal dezakezu", "lang": "eu-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_off.intent", "machine_generated": true}
+{"utterance": "utzi pantaila itzaltzen", "lang": "eu-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_off.intent", "machine_generated": true}
+{"utterance": "mantendu pantaila piztuta", "lang": "eu-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_on.intent", "machine_generated": true}
+{"utterance": "ez itzali pantaila", "lang": "eu-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_on.intent", "machine_generated": true}
+{"utterance": "egon esna", "lang": "eu-ES", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_on.intent", "machine_generated": true}

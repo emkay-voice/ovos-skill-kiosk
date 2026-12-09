@@ -1,0 +1,15 @@
+{"utterance": "vollbild aus", "lang": "de-DE", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_off.intent", "machine_generated": true}
+{"utterance": "vollbild beenden", "lang": "de-DE", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_off.intent", "machine_generated": true}
+{"utterance": "verlass den vollbildmodus", "lang": "de-DE", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_off.intent", "machine_generated": true}
+{"utterance": "vollbild", "lang": "de-DE", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_on.intent", "machine_generated": true}
+{"utterance": "geh in den vollbildmodus", "lang": "de-DE", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_on.intent", "machine_generated": true}
+{"utterance": "vollbild an", "lang": "de-DE", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "fullscreen_on.intent", "machine_generated": true}
+{"utterance": "installiere dich als app", "lang": "de-DE", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "install_app.intent", "machine_generated": true}
+{"utterance": "installiere die app", "lang": "de-DE", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "install_app.intent", "machine_generated": true}
+{"utterance": "leg dich auf den startbildschirm", "lang": "de-DE", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "install_app.intent", "machine_generated": true}
+{"utterance": "lass den bildschirm schlafen", "lang": "de-DE", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_off.intent", "machine_generated": true}
+{"utterance": "du darfst den bildschirm ausschalten", "lang": "de-DE", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_off.intent", "machine_generated": true}
+{"utterance": "lass den bildschirm ausgehen", "lang": "de-DE", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_off.intent", "machine_generated": true}
+{"utterance": "lass den bildschirm an", "lang": "de-DE", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_on.intent", "machine_generated": true}
+{"utterance": "schalte den bildschirm nicht aus", "lang": "de-DE", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_on.intent", "machine_generated": true}
+{"utterance": "bleib wach", "lang": "de-DE", "skill_id": "ovos-skill-kiosk.emkay-voice", "intent_label": "keep_awake_on.intent", "machine_generated": true}
