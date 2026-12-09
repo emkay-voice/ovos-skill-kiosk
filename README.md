@@ -1,4 +1,4 @@
-# <img src='res/icon.png' width='50' height='50' style='vertical-align:bottom'/> Kiosk
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-kiosk/main/res/icon.png' width='50' height='50' style='vertical-align:bottom'/> Kiosk
 
 An [OpenVoiceOS](https://openvoiceos.org) skill for an assistant that lives
 on a screen: a phone on its charger, a tablet on the wall, a Pi in kiosk
@@ -14,7 +14,7 @@ mode. By voice:
 
 Made for [Emkay](https://github.com/emkay-voice/emkay), OpenVoiceOS in the
 browser, in all twelve languages it ships (the translations other than
-English and Danish are in [`tools/translations.py`](tools/translations.py)).
+English and Danish are in [`tools/translations.py`](https://github.com/emkay-voice/ovos-skill-kiosk/blob/main/tools/translations.py)).
 
 ## How it works
 
