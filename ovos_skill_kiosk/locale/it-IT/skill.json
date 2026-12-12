@@ -6,9 +6,9 @@
   "license": "Apache-2.0",
   "author": "emkay-voice",
   "name": "Kiosk",
-  "description": "Un assistente su uno schermo, con la voce: schermo intero, schermo acceso, installare come app.",
+  "description": "Un assistente su uno schermo, a voce: schermo intero, schermo sempre acceso, installazione come app.",
   "examples": [
-    "Schermo intero",
+    "Vai a schermo intero",
     "Tieni lo schermo acceso",
     "Installati come app"
   ],

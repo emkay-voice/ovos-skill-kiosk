@@ -1,4 +1,5 @@
 tieni lo schermo acceso
-non spegnere lo schermo
-resta sveglio
+non (spegnere|far spegnere) lo schermo
+resta (sveglio|acceso)
 lascia lo schermo acceso
+tieni acceso il display
