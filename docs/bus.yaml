@@ -1,0 +1,9 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.kiosk.{what}:
+    when: send ovos.kiosk.<what>; the screen's answer, or None
+listens:
+  ovos.kiosk.{what}.response:
+    does: the answer to ovos.kiosk.{what}, which it asked
